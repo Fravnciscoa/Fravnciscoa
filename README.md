@@ -1,60 +1,85 @@
-👋 Hola, soy Francisco
+<div align="center">
 
-Soy estudiante de Ingeniería Informática en la PUCV (Chile), con foco en desarrollo web y móvil usando Ionic + Angular, backend con Node.js / Flask y bases de datos PostgreSQL.
-Me apasiona crear soluciones útiles, limpias y reales, especialmente las que mejoran la vida universitaria o resuelven problemas cotidianos.
+# 👋 Hola, soy **Francisco Castro**
+🎓 *Estudiante de Ingeniería Informática* en la **Pontificia Universidad Católica de Valparaíso (PUCV, Chile)**  
+💻 Apasionado por el desarrollo de software **web y móvil**, el **backend** y la **optimización computacional**  
 
-🚀 Actualmente
+---
 
-👨‍💻 Desarrollando Marketplace Universitario — una app para arriendo e intercambio de objetos entre estudiantes (reservas, reputación, geolocalización).
+</div>
 
-📚 Profundizando en Ionic/Angular, Node.js, PostgreSQL y Testing automatizado.
+## 🚀 Actualmente
 
-🧠 Aprendiendo y aplicando optimización (VRP), diseño UX con entrevistas/encuestas, y requerimientos ágiles con Scrum.
+- 🧩 Desarrollando **Marketplace Universitario** → App para arriendo e intercambio entre estudiantes *(reservas, reputación, geolocalización)*  
+- 🔍 Profundizando en **Ionic/Angular**, **Node.js**, **PostgreSQL** y **Testing automatizado**  
+- 🧠 Explorando **Optimización (VRP)**, **UX Research**, e **Ingeniería de Requerimientos Ágil (Scrum)**  
 
-🧰 Stack Principal
+<br>
 
-Frontend: TypeScript · Angular · Ionic · Capacitor
-Backend: Node.js · Express · Python · Flask
-Base de Datos: PostgreSQL · SQLite
-Otros: Docker (básico) · GitHub Actions · C (estructuras de datos) · Google Colab
+## 🧰 Stack Principal
 
-🧩 Experiencia Académica y Técnica
+| Categoría | Tecnologías |
+|------------|--------------|
+| **Frontend** | TypeScript · Angular · Ionic · Capacitor |
+| **Backend** | Node.js · Express · Python · Flask |
+| **Base de Datos** | PostgreSQL · SQLite |
+| **Otros** | Docker (básico) · GitHub Actions · C (estructuras de datos) · Google Colab |
 
-Optimización (VRP): Modelado y resolución del Vehicle Routing Problem con heurísticas y OR-Tools.
+<br>
 
-Ingeniería de Requerimientos: Aplicación de métodos ágiles (Scrum, Inception, Historias de Usuario).
+## 🎓 Experiencia Académica y Técnica
 
-UX Research: Entrevistas, encuestas y evaluación heurística de plataformas web.
+### 🧮 Optimización (VRP)
+Modelado y resolución del *Vehicle Routing Problem* mediante heurísticas y **Google OR-Tools**.
 
-Estructuras de Datos en C: Implementación de árboles, listas y estructuras dinámicas.
+### 💬 Ingeniería de Requerimientos
+Análisis y documentación de requerimientos con **Scrum**, **Historias de Usuario** y **especificación ágil/tradicional**.
 
-Estadística Computacional (Python): Análisis de datos y visualización en Google Colab.
+### 🎨 UX Research
+Diseño de **entrevistas**, **encuestas** y **evaluación heurística** de interfaces. *(Proyecto: TripAdvisor)*
 
-Modelos Relacionales: Diseño ER y normalización con PostgreSQL/SQLite.
+### 🧱 Estructuras de Datos en C
+Implementación de **árboles**, **listas enlazadas** y **estructuras dinámicas** con foco en rendimiento.
 
-🌟 Proyectos Destacados
+### 📊 Estadística Computacional (Python)
+Análisis y visualización de datos con **pandas**, **NumPy** y **matplotlib** en **Google Colab**.
 
-Marketplace Universitario — Plataforma PUCV para intercambio de libros, instrumentos y bicis con sistema de reservas y reputación.
-📂 Repo: Fravnciscoa/Marketplace-universitario
+### 🗃️ Modelos Relacionales
+Diseño **Entidad–Relación**, **normalización** y **consultas SQL** con **PostgreSQL** y **SQLite**.
 
-Gestión de Agenda (Java) — CRUD de eventos con etiquetas, filtrado y base para futura GUI y persistencia.
-📂 Repo: Fravnciscoa/Gestion-de-Agenda
+<br>
 
-BlockBreaker (Java) — Juego estilo Arkanoid como práctica de POO.
-📂 Repo: Fravnciscoa/ProyectoBlockBreaker
+## 🌟 Proyectos Destacados
 
-✅ Lo que aporto
+### 🛒 [Marketplace Universitario](https://github.com/Fravnciscoa/Marketplace-universitario)
+Plataforma PUCV para **intercambio de libros, instrumentos y bicicletas** entre estudiantes.  
+Incluye **reservas**, **reputación**, **autenticación** y diseño **responsive**.
 
-🧹 Código limpio y documentado
+---
 
-📖 READMEs claros y útiles
+### 📅 [Gestión de Agenda (Java)](https://github.com/Fravnciscoa/Gestion-de-Agenda)
+CRUD de eventos con **etiquetado, filtrado** y base para futura **GUI y persistencia**.
 
-⚙️ Scripts reproducibles y sin dolores de cabeza
+---
 
-🔍 Mentalidad orientada a producto y experiencia real de usuario
+### 🧱 [BlockBreaker (Java)](https://github.com/Fravnciscoa/ProyectoBlockBreaker)
+Juego tipo *Arkanoid* como práctica de **POO**, con **detección de colisiones** y niveles progresivos.
 
-📫 Contacto
+<br>
 
-💼 https://www.linkedin.com/in/fravncisco/
+## ✅ Lo que aporto
 
-✉️ fravn.saavedra@gmail.com
+> 🧹 **Código limpio y mantenible**  
+> 📖 **READMEs claros y útiles**  
+> ⚙️ **Proyectos reproducibles sin dolores de cabeza**  
+> 💡 **Enfoque en la experiencia de usuario y la calidad del producto**
+
+<br>
+
+## 📫 Contacto
+
+- 💼 [**LinkedIn**](https://www.linkedin.com/in/fravncisco/)  
+- ✉️ **fravn.saavedra@gmail.com**
+
+---
+
