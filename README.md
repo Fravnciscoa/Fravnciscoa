@@ -1,24 +1,60 @@
-# 👋 Hola, soy Francisco
+👋 Hola, soy Francisco
 
-Estudiante de Ing. Informática (PUCV, Chile) enfocado en **web/móvil (Ionic + Angular)**, **backend (Node/Flask)** y **PostgreSQL**. Me gustan los proyectos con impacto real en la vida y vida universitaria y el aprendizaje aplicable.
+Soy estudiante de Ingeniería Informática en la PUCV (Chile), con foco en desarrollo web y móvil usando Ionic + Angular, backend con Node.js / Flask y bases de datos PostgreSQL.
+Me apasiona crear soluciones útiles, limpias y reales, especialmente las que mejoran la vida universitaria o resuelven problemas cotidianos.
 
-## 🚀 Ahora
-- Construyendo **Marketplace Universitario** (reservas, reputación, geolocalización).  
-- Profundizando en **Ionic/Angular**, **Node.js**, **PostgreSQL** y **Testing**.
+🚀 Actualmente
 
-## 🧰 Stack principal
-TypeScript · Angular · Ionic · Capacitor · Node.js · Express · Python · Flask · Java · PostgreSQL · Docker (básico) · GitHub Actions
+👨‍💻 Desarrollando Marketplace Universitario — una app para arriendo e intercambio de objetos entre estudiantes (reservas, reputación, geolocalización).
 
-## 🔎 Proyectos destacados
-- **Marketplace-universitario** – plataforma PUCV para arriendo/intercambio de libros, calculadoras, instrumentos y bicis, con reservas y reputación.  
-  Repo: /Fravnciscoa/Marketplace-universitario
-- **Gestión de Agenda (Java)** – CRUD de eventos con etiquetado/filtrado, base para GUI y persistencia.  
-  Repo: /Fravnciscoa/Gestion-de-Agenda
-- **BlockBreaker (Java)** – juego estilo Arkanoid como práctica de POO.  
-  Repo: /Fravnciscoa/ProyectoBlockBreaker
+📚 Profundizando en Ionic/Angular, Node.js, PostgreSQL y Testing automatizado.
 
-## ✅ Qué aporto
-Código limpio, READMEs claros, pruebas básicas automáticas, y foco en entregar algo que corra sin dolor.
+🧠 Aprendiendo y aplicando optimización (VRP), diseño UX con entrevistas/encuestas, y requerimientos ágiles con Scrum.
 
-## 📫 Contacto
-LinkedIn: https://www.linkedin.com/in/fravncisco/ · Email: fravn.saavedra@gmail.com
+🧰 Stack Principal
+
+Frontend: TypeScript · Angular · Ionic · Capacitor
+Backend: Node.js · Express · Python · Flask
+Base de Datos: PostgreSQL · SQLite
+Otros: Docker (básico) · GitHub Actions · C (estructuras de datos) · Google Colab
+
+🧩 Experiencia Académica y Técnica
+
+Optimización (VRP): Modelado y resolución del Vehicle Routing Problem con heurísticas y OR-Tools.
+
+Ingeniería de Requerimientos: Aplicación de métodos ágiles (Scrum, Inception, Historias de Usuario).
+
+UX Research: Entrevistas, encuestas y evaluación heurística de plataformas web.
+
+Estructuras de Datos en C: Implementación de árboles, listas y estructuras dinámicas.
+
+Estadística Computacional (Python): Análisis de datos y visualización en Google Colab.
+
+Modelos Relacionales: Diseño ER y normalización con PostgreSQL/SQLite.
+
+🌟 Proyectos Destacados
+
+Marketplace Universitario — Plataforma PUCV para intercambio de libros, instrumentos y bicis con sistema de reservas y reputación.
+📂 Repo: Fravnciscoa/Marketplace-universitario
+
+Gestión de Agenda (Java) — CRUD de eventos con etiquetas, filtrado y base para futura GUI y persistencia.
+📂 Repo: Fravnciscoa/Gestion-de-Agenda
+
+BlockBreaker (Java) — Juego estilo Arkanoid como práctica de POO.
+📂 Repo: Fravnciscoa/ProyectoBlockBreaker
+
+✅ Lo que aporto
+
+🧹 Código limpio y documentado
+
+📖 READMEs claros y útiles
+
+⚙️ Scripts reproducibles y sin dolores de cabeza
+
+🔍 Mentalidad orientada a producto y experiencia real de usuario
+
+📫 Contacto
+
+💼 LinkedIn
+
+✉️ fravn.saavedra@gmail.com
