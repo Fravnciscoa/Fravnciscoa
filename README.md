@@ -55,6 +55,6 @@ BlockBreaker (Java) — Juego estilo Arkanoid como práctica de POO.
 
 📫 Contacto
 
-💼 LinkedIn
+💼 https://www.linkedin.com/in/fravncisco/
 
 ✉️ fravn.saavedra@gmail.com
