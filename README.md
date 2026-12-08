@@ -1,85 +1,55 @@
-<div align="center">
+# Francisco Castro Saavedra
 
-# 👋 Hola, soy **Francisco Castro**
-🎓 *Estudiante de Ingeniería Informática* en la **Pontificia Universidad Católica de Valparaíso (PUCV, Chile)**  
-💻 Apasionado por el desarrollo de software **web y móvil**, el **backend** y la **optimización computacional**  
+Ingeniero en Informática, egresado de la Pontificia Universidad Católica de Valparaíso (2026). Vivo en Limache, Región de Valparaíso, y estoy buscando mi primer trabajo en desarrollo de software. En paralelo estudio Linux y cloud.
 
----
+Me gusta trabajar en el backend, pero he construido aplicaciones completas: API, base de datos, interfaz, pruebas y despliegue.
 
-</div>
+## Proyecto de título: Insight
 
-## 🚀 Actualmente
+Insight es una bitácora personal que convierte lo que escribes o dictas en un grafo de conocimiento. Cada entrada se analiza (tono emocional, personas, lugares, temas), se guarda en Neo4j y se muestra como un mapa navegable, una línea temporal y una vista de memorias. Lo desarrollé entre marzo y noviembre de 2026 y lo presenté con nota 7,0.
 
-- 🧩 Desarrollando **Marketplace Universitario** → App para arriendo e intercambio entre estudiantes *(reservas, reputación, geolocalización)*  
-- 🔍 Profundizando en **Ionic/Angular**, **Node.js**, **PostgreSQL** y **Testing automatizado**  
-- 🧠 Explorando **Optimización (VRP)**, **UX Research**, e **Ingeniería de Requerimientos Ágil (Scrum)**  
+- Backend asíncrono en FastAPI. El análisis de texto usa Llama 3.3 70B con LangChain y Groq, y la búsqueda por significado usa embeddings calculados en el servidor (multilingual-e5).
+- Frontend en React con dos motores de grafos: Cytoscape.js y Sigma.js sobre WebGL, probado con diarios de 2.000 entradas.
+- Cifrado de datos en reposo con rotación de claves, JWT con bcrypt, Content Security Policy y los derechos de acceso y supresión de la Ley 21.719.
+- La detección de señales de riesgo emocional corre en el propio servidor y no se envía a terceros.
+- Accesibilidad WCAG 2.1 AA, verificada con axe.
+- 1.642 pruebas de backend (pytest), 1.313 unitarias de frontend y 517 end to end con Playwright, con integración continua en GitHub Actions. Más de 1.300 commits.
 
-<br>
+El repositorio es privado por ahora. Si te interesa verlo, escríbeme.
 
-## 🧰 Stack Principal
+## Práctica profesional: MuniFinanzas
 
-| Categoría | Tecnologías |
-|------------|--------------|
-| **Frontend** | TypeScript · Angular · Ionic · Capacitor |
-| **Backend** | Node.js · Express · Python · Flask |
-| **Base de Datos** | PostgreSQL · SQLite |
-| **Otros** | Docker (básico) · GitHub Actions · C (estructuras de datos) · Google Colab |
+Entre diciembre de 2025 y enero de 2026 hice la práctica en la Ilustre Municipalidad de Limache. Desarrollé un sistema para registrar y analizar los ingresos diarios de la municipalidad y de sus áreas de Salud y Educación.
 
-<br>
+- API REST en .NET 8 con Entity Framework Core y MySQL, autenticación JWT y roles.
+- Patrón Repository con Unit of Work, auditoría de cada operación y logging estructurado con Serilog.
+- Agente que importa datos de forma masiva desde varias fuentes.
+- Aplicación en React y Vite con más de nueve módulos CRUD, dashboard con Chart.js e instalación como PWA.
+- Todo corre en contenedores con Docker Compose.
 
-## 🎓 Experiencia Académica y Técnica
+## Otros proyectos
 
-### 🧮 Optimización (VRP)
-Modelado y resolución del *Vehicle Routing Problem* mediante heurísticas y **Google OR-Tools**.
+| Proyecto | Qué es | Tecnologías |
+|---|---|---|
+| [Marketplace Universitario](https://github.com/Fravnciscoa/Marketplace-universitario) | App para que estudiantes de la PUCV compren, vendan o intercambien productos. Trabajo en equipo de cuatro. | Ionic, Angular, Node.js, Express, PostgreSQL |
+| [Simulated Annealing para CVRP](https://github.com/Fravnciscoa/Simulated-Annealing-CVRP) | Recocido simulado para el problema de ruteo de vehículos con capacidad, con instancias fácil, media y difícil. | Python |
+| [PWO para USCP](https://github.com/Fravnciscoa/PWO) | Painted Wolf Optimization binarizado para el problema de cobertura de conjuntos, con análisis de convergencia. | Python |
+| [PrepWise](https://github.com/Fravnciscoa/Negocios) | Propuesta de software B2B para reducir el desperdicio de alimentos en casinos universitarios, presentada en una feria de innovación. | HTML, JavaScript, Python |
+| [Gestión de Agenda](https://github.com/Fravnciscoa/Gestion-de-Agenda) | Sistema de reuniones y actividades con etiquetado y filtrado. | Java |
+| [BlockBreaker](https://github.com/Fravnciscoa/ProyectoBlockBreaker) | Juego tipo Arkanoid con detección de colisiones. | Java |
+| [Linux Journey](https://github.com/Fravnciscoa/Linux-Journey) | Mis apuntes mientras aprendo Linux. | Linux |
 
-### 💬 Ingeniería de Requerimientos
-Análisis y documentación de requerimientos con **Scrum**, **Historias de Usuario** y **especificación ágil/tradicional**.
+## Tecnologías que he usado
 
-### 🎨 UX Research
-Diseño de **entrevistas**, **encuestas** y **evaluación heurística** de interfaces. *(Proyecto: TripAdvisor)*
+- Lenguajes: Python, C#, JavaScript, TypeScript, Java, C, SQL
+- Backend: FastAPI, ASP.NET Core (.NET 8), Entity Framework Core, Node.js con Express
+- Frontend: React, Vite, Angular, Ionic, Tailwind CSS
+- Bases de datos: PostgreSQL, MySQL, SQLite, Neo4j
+- IA aplicada: LangChain, Groq, sentence-transformers
+- DevOps: Docker, Docker Compose, GitHub Actions, Git
+- Pruebas: pytest, Vitest, Playwright, xUnit
 
-### 🧱 Estructuras de Datos en C
-Implementación de **árboles**, **listas enlazadas** y **estructuras dinámicas** con foco en rendimiento.
+## Contacto
 
-### 📊 Estadística Computacional (Python)
-Análisis y visualización de datos con **pandas**, **NumPy** y **matplotlib** en **Google Colab**.
-
-### 🗃️ Modelos Relacionales
-Diseño **Entidad–Relación**, **normalización** y **consultas SQL** con **PostgreSQL** y **SQLite**.
-
-<br>
-
-## 🌟 Proyectos Destacados
-
-### 🛒 [Marketplace Universitario](https://github.com/Fravnciscoa/Marketplace-universitario)
-Plataforma PUCV para **intercambio de libros, instrumentos y bicicletas** entre estudiantes.  
-Incluye **reservas**, **reputación**, **autenticación** y diseño **responsive**.
-
----
-
-### 📅 [Gestión de Agenda (Java)](https://github.com/Fravnciscoa/Gestion-de-Agenda)
-CRUD de eventos con **etiquetado, filtrado** y base para futura **GUI y persistencia**.
-
----
-
-### 🧱 [BlockBreaker (Java)](https://github.com/Fravnciscoa/ProyectoBlockBreaker)
-Juego tipo *Arkanoid* como práctica de **POO**, con **detección de colisiones** y niveles progresivos.
-
-<br>
-
-## ✅ Lo que aporto
-
-> 🧹 **Código limpio y mantenible**  
-> 📖 **READMEs claros y útiles**  
-> ⚙️ **Proyectos reproducibles sin dolores de cabeza**  
-> 💡 **Enfoque en la experiencia de usuario y la calidad del producto**
-
-<br>
-
-## 📫 Contacto
-
-- 💼 [**LinkedIn**](https://www.linkedin.com/in/fravncisco/)  
-- ✉️ **fravn.saavedra@gmail.com**
-
----
-
+- Correo: fravn.castro.s@gmail.com
+- LinkedIn: [linkedin.com/in/fravncisco](https://www.linkedin.com/in/fravncisco/)
